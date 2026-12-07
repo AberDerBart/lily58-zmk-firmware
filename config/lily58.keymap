@@ -54,8 +54,8 @@
             display-name = "Raise Layer";
             bindings = <
 &trans    &trans &trans  &trans  &trans  &trans                       &studio_unlock &trans     &trans    &trans    &trans    &trans
-&trans    &kp F9 &kp F10 &kp F11 &kp F12 &trans                       &trans         &kp HOME   &kp PG_DN &kp PG_UP &kp END   &trans
-&trans    &kp F5 &kp F6  &kp F7  &kp F8  &trans                       &trans         &kp LEFT   &kp DOWN  &kp UP    &kp RIGHT &trans
+&trans    &kp F9 &kp F10 &kp F11 &kp F12 &trans                       &kp HOME       &kp PG_DN  &kp PG_UP &kp END   &trans    &trans
+&trans    &kp F5 &kp F6  &kp F7  &kp F8  &trans                       &kp LEFT       &kp DOWN   &kp UP    &kp RIGHT &trans    &trans
 &trans    &kp F1 &kp F2  &kp F3  &kp F4  &trans    &trans   &trans    &trans         &trans     &trans    &trans    &trans    &trans  
                          &trans  &trans  &trans    &trans   &trans    &trans         &trans     &trans
             >;
