@@ -1,0 +1,48 @@
+{
+  "nodes": {
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1796799557,
+        "narHash": "sha256-rrW2cA6jM5VYd2NOOsqf+MhcY+SbEPWKqzGN5HQ7pIY=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "1a679097240bd2402722c2ee3340320ee9b770c5",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-26.05",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "nixpkgs": "nixpkgs",
+        "zmk-nix": "zmk-nix"
+      }
+    },
+    "zmk-nix": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796517756,
+        "narHash": "sha256-7qS/OeLJRB0gqA2kdQ8IIXQjdu/eM1rW950W8ignxgo=",
+        "owner": "lilyinstarlight",
+        "repo": "zmk-nix",
+        "rev": "205bbad3d285c7a0db247ffd6954b0b94d9e59ba",
+        "type": "github"
+      },
+      "original": {
+        "owner": "lilyinstarlight",
+        "repo": "zmk-nix",
+        "type": "github"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
